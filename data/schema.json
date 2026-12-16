@@ -1,0 +1,46 @@
+{
+  "repo": "mastodon-ai-posts-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "mastodon_ai_posts.parquet",
+      "rows": 463849,
+      "bytes": 39478761,
+      "columns": [
+        {
+          "column": "source",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "id",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "record_kind",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "disclosure",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "tag",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "favourites",
+          "type": "BIGINT"
+        },
+        {
+          "column": "reactions",
+          "type": "VARCHAR[]"
+        },
+        {
+          "column": "text",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
